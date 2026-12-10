@@ -1,77 +1,60 @@
-<div align="center">
+<p align="center">
+  <img src="assets/header.png" width="100%" alt="A spectrogram in which the frequencies spell hello, I'm ugur ♪">
+</p>
 
+<p align="center">
+  <a href="https://akinnugur.github.io/akinnUgur/hello.wav"><sub>▶ listen to the header</sub></a>
+</p>
 
-  ## 🚀 Who Am I?
-  
-  I am a **Computer Engineer** and **Tech Entrepreneur** based in **Antalya, Turkey**. 
-  
-  As the **Founder of Baksoft Arge**, a startup established with the prestigious **TÜBİTAK BİGG** grant at **Antalya Technopark**, I specialize in architecting the digital backbone of the future. My work lies at the intersection of high-performance engineering and innovative system design.
+<h3 align="center">I make the call. Then I make it right.</h3>
 
-  I don't just write code; I engineer scalable ecosystems, sophisticated AI architectures, and robust backend solutions that drive business value.
+<br>
 
-  <a href="https://linkedin.com/in/akinn-ugur">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:akinn.ugur@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://baksoftarge.com">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" />
-  </a>
+<!-- variation:start -->
+<a href="https://akinnugur.github.io/akinnUgur/"><img src="https://akinnugur.github.io/akinnUgur/variation.svg?v=20261210" width="100%" alt="Tonight's variation of the K. 265 theme (K=4, seed 20261210)"></a>
 
-</div>
+<p align="center"><em>Mozart wrote 12 variations on this theme. My GitHub writes one every night.</em><br>
+<a href="https://akinnugur.github.io/akinnUgur/"><b>▶ play tonight's variation</b></a> · <a href="https://github.com/akinnUgur/diminution-optimization/blob/main/paper/main.pdf"><b>📄 read the paper</b></a></p>
+<!-- variation:end -->
 
----
+<br>
 
-### 💎 Core Competencies & Engineering Mastery
+### `git log --graph --oneline mir`
 
-I possess a deep technical prowess in building complex systems from the ground up. My expertise focuses on three major pillars:
+```console
+* 4f1c9e2 (HEAD -> main) feat(symbolic): theme-conditioned variation generation   [MSc thesis]
+* 7b2e410 feat(optim): melodic diminution as exact ILP / DP                         [paper]
+* 3c9d1a2 refactor(brain): music theory is math, not guitar. rebuilt from scratch
+| * e44f0b7 (dsp/transcription) wip: guitar tab & solfège from raw audio
+|/
+* 9a0c5e1 feat(audio): chord recognition in mixed audio                             [Hakoru]
+* 0000001 init: picked up a guitar, asked "how does this actually work?"
+```
 
-#### 🧠 Advanced AI System Architecture
-Mastery in designing and deploying end-to-end Artificial Intelligence pipelines. From **Computer Vision** models to intelligent automation agents, I architect systems that can see, analyze, and decide with high precision.
-* *Key Skills:* YOLO Architectures, Neural Networks, Predictive Modeling, Automated Decision Systems.
+<sub>[Hakoru](https://hakoru.net) · [paper](https://github.com/akinnUgur/diminution-optimization/blob/main/paper/main.pdf) · [model](https://github.com/akinnUgur/diminution-optimization)</sub>
 
-#### 🔌 High-Performance API & Backend Ecosystems
-Specialized in constructing the "brain" of applications. I build scalable, secure, and lightning-fast **RESTful APIs** and microservices. My backend architectures are designed to handle high concurrency and complex data orchestration seamlessly.
-* *Key Skills:* .NET Core, FastAPI, CI/CD Pipelines, Server Management, Database Optimization.
+### Everything else
 
-#### 📡 Digital Signal Processing (DSP) & Optimization
-Deep understanding of signal analysis and processing algorithms. I leverage **DSP** principles to refine raw data into actionable insights, ensuring maximum efficiency and accuracy in data-driven applications.
-* *Key Skills:* Signal Analysis, Image Processing Algorithms, Real-time Data Processing.
+<!-- uptime:start -->
+```console
+$ docker compose ps
+NAME             IMAGE                 STATUS
+ugur-cto         baksoft/cto:latest    Up 23 months (healthy)
+client-prod      baksoft/*             Up (12/12 healthy) · 99% uptime each
+ugur-api         dotnet:10             Up (healthy) · clean architecture, obviously
+ugur-devops      coolify/self-hosted   Up (healthy) · ships on green tests only
+ugur-architect   adr:latest            Up · writes the ADR before the code
+ugur-agents      ai/fleet              Up · I review, they type
+ugur-mir         python:3.13           Up · see above
+ugur-sleep       human:25              Exited (137)
+```
+<!-- uptime:end -->
 
----
+<sub><code>ugur-cto</code> is running at <a href="https://baksoftarge.com">Baksoft Arge</a>.</sub>
 
-### 🛠️ The Arsenal (Tech Stack)
+<br>
 
-<div align="center">
-
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matlab-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" />
-
-  <br/>
-
-  <img src="https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  
-  <br/>
-
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=yolo&logoColor=black" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-
-  <br/>
-
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux_Server-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-
-</div>
-
----
-
-<div align="center">
-  <sub>Architecting the future at Baksoft Arge.</sub>
-</div>
+<p align="center"><sub>
+  <a href="https://linkedin.com/in/akinn-ugur">linkedin</a> ·
+  <a href="mailto:akinn.ugur@gmail.com">akinn.ugur@gmail.com</a>
+</sub></p>

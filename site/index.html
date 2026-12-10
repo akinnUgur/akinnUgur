@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tonight's variation · akinnUgur</title>
+  <meta name="description" content="A new variation of Mozart's K. 265 theme every night, sampled exactly from a melodic diminution model and driven by my GitHub activity.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <p class="eyebrow">tonight's variation · theme: Mozart K. 265</p>
+    <h1 id="date">…</h1>
+    <p class="params" id="params">loading…</p>
+
+    <canvas id="roll" width="1200" height="360" aria-label="Piano roll of tonight's variation"></canvas>
+
+    <div class="controls">
+      <button id="play-var" class="primary" disabled>▶ Play variation</button>
+      <button id="play-theme" disabled>▶ Play theme</button>
+      <button id="stop" disabled>■ Stop</button>
+    </div>
+
+    <section class="about">
+      <p>Every night a GitHub Action counts my contributions of the last seven days, maps them to
+        <b>K</b>, the number of notes per measure (a quiet week stays close to the theme, a busy one
+        fills it with sixteenths), and samples one melody exactly from the model's Boltzmann
+        distribution with the date as the seed.</p>
+      <p>The model treats melodic diminution as a constrained integer program: the theme's notes on
+        strong beats are kept, and every tick in between is filled by optimization.</p>
+      <p class="links">
+        <a href="https://github.com/akinnUgur/diminution-optimization/blob/main/paper/main.pdf">📄 paper</a>
+        <a href="https://github.com/akinnUgur/diminution-optimization">⌥ model</a>
+        <a href="https://github.com/akinnUgur">← profile</a>
+      </p>
+    </section>
+  </main>
+  <script src="player.js"></script>
+</body>
+</html>

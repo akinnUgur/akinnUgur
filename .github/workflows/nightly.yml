@@ -1,0 +1,70 @@
+name: nightly variation
+
+on:
+  schedule:
+    - cron: "17 0 * * *"   # 03:17 Istanbul
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "profilegen/**", "scripts/**", "assets/**", ".github/workflows/nightly.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+env:
+  # The model repo is read-only for this project. Bump this when the model changes.
+  MODEL_SHA: bd7388ddd4bfd5b764fe64545f6ce2714a00037e
+
+jobs:
+  variation:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check out the model (pinned)
+        uses: actions/checkout@v5
+        with:
+          repository: akinnUgur/diminution-optimization
+          ref: ${{ env.MODEL_SHA }}
+          path: model
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: model/requirements.txt
+
+      - run: pip install -r model/requirements.txt
+
+      - name: Tests
+        run: python -m pytest -q
+        env:
+          MODEL_DIR: model
+
+      - name: Tonight's variation
+        run: python scripts/nightly.py --model-dir model --site-dir site --readme README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Commit README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || { git commit -m "chore: tonight's variation"; git push; }
