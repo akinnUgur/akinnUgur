@@ -22,11 +22,8 @@ env:
   MODEL_SHA: bd7388ddd4bfd5b764fe64545f6ce2714a00037e
 
 jobs:
-  variation:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -59,9 +56,30 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: readme
+          path: README.md
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
 
+  readme:
+    # Only after the site is live, so the README never points at a piece that isn't there.
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: readme
       - name: Commit README
         run: |
           git config user.name "github-actions[bot]"
