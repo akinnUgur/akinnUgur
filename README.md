@@ -7,6 +7,7 @@
 </p>
 
 <h3 align="center">I make the call. Then I make it right.</h3>
+<p align="center">co-founder &amp; CTO at <a href="https://baksoftarge.com">Baksoft Arge</a> · MSc research: music as an optimization problem</p>
 
 <br>
 
@@ -22,13 +23,13 @@
 ### `git log --graph --oneline mir`
 
 ```console
-* 4f1c9e2 (HEAD -> main) feat(symbolic): theme-conditioned variation generation   [MSc thesis]
-* 7b2e410 feat(optim): melodic diminution as exact ILP / DP                         [paper]
-* 3c9d1a2 refactor(brain): music theory is math, not guitar. rebuilt from scratch
-| * e44f0b7 (dsp/transcription) wip: guitar tab & solfège from raw audio
+* 4f1c9e2 (HEAD -> main) feat: variation generation    [MSc thesis]
+* 7b2e410 feat: melodic diminution as exact ILP / DP   [paper]
+* 3c9d1a2 refactor: music theory is math, not guitar
+| * e44f0b7 (dsp) wip: guitar tab & solfège from audio
 |/
-* 9a0c5e1 feat(audio): chord recognition in mixed audio                             [Hakoru]
-* 0000001 init: picked up a guitar, asked "how does this actually work?"
+* 9a0c5e1 feat: chord recognition in mixed audio       [Hakoru]
+* 0000001 init: picked up a guitar. "how does this work?"
 ```
 
 <sub>[Hakoru](https://hakoru.net) · [paper](https://github.com/akinnUgur/diminution-optimization/blob/main/paper/main.pdf) · [model](https://github.com/akinnUgur/diminution-optimization)</sub>
