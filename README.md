@@ -23,14 +23,16 @@
 ### `git log --graph --oneline mir`
 
 ```console
-* 4f1c9e2 (HEAD -> main) feat: variation generation    [MSc thesis]
-* 7b2e410 feat: melodic diminution as exact ILP / DP   [paper]
-* 3c9d1a2 refactor: music theory is math, not guitar
-| * e44f0b7 (dsp) wip: guitar tab & solfège from audio
+* 4f1c9e2 (HEAD -> main) feat: theme-conditioned variations     [MSc thesis]
+* 7b2e410 feat: melodic diminution as exact ILP / DP            [paper]
+* 3c9d1a2 refactor: signals -> symbols. theory is math
+| * e44f0b7 (hakoru) goal: transcribe everything. tabs next
+| * 9a0c5e1 feat: chords, sections, lyrics, bpm from any song   [Hakoru]
 |/
-* 9a0c5e1 feat: chord recognition in mixed audio       [Hakoru]
 * 0000001 init: picked up a guitar. "how does this work?"
 ```
+
+<p align="center"><em>I've never tried composing. Inspiration sounds like magic to me, so I'm looking for the math underneath.</em></p>
 
 <sub>[Hakoru](https://hakoru.net) · [paper](https://github.com/akinnUgur/diminution-optimization/blob/main/paper/main.pdf) · [model](https://github.com/akinnUgur/diminution-optimization)</sub>
 
