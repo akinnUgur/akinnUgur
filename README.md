@@ -12,7 +12,7 @@
 <br>
 
 <!-- variation:start -->
-<a href="https://akinnugur.github.io/akinnUgur/"><img src="https://akinnugur.github.io/akinnUgur/variation.svg?v=20261210" width="100%" alt="Tonight's variation of the K. 265 theme (K=16, seed 20261210)"></a>
+<a href="https://akinnugur.github.io/akinnUgur/"><img src="https://akinnugur.github.io/akinnUgur/variation.svg?v=20261211" width="100%" alt="Tonight's variation of the K. 265 theme (K=16, seed 20261211)"></a>
 
 <p align="center"><em>Mozart wrote 12 variations on this theme. My GitHub writes one every night.</em><br>
 <a href="https://akinnugur.github.io/akinnUgur/"><b>▶ play tonight's variation</b></a> · <a href="https://github.com/akinnUgur/diminution-optimization/blob/main/paper/main.pdf"><b>📄 read the paper</b></a></p>
